@@ -1,4 +1,29 @@
-## Hi there 👋
+# Hi, I'm Vishal Singh 👋
+
+Cloud & Security Engineer in progress.
+
+## 🚀 Career Goal
+
+To become a Cloud Security Engineer and build secure cloud infrastructure.
+
+## 🛠️ Skills I'm Learning
+
+* Linux Administration
+* Microsoft Azure
+* Cloud Security
+* DevOps Fundamentals
+* Networking & Infrastructure
+
+## 📂 Projects (Coming Soon)
+
+* Linux Server Hardening Lab
+* Azure Secure Architecture
+* Cloud Monitoring Setup
+* Security Incident Simulation
+
+## 📫 Contact
+
+Email: [vishalsingh.cloudops@gmail.com](mailto:vishalsingh.cloudops@gmail.com)
 
 <!--
 **vishalsingh-cloudops/vishalsingh-cloudops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
